@@ -35,3 +35,4 @@ dependencyResolutionManagement {
 rootProject.name = "Co-piloto"
 include(":app")
 include(":wear")
+include(":tv")

@@ -136,18 +136,31 @@ class WatchCommunicationManager(private val context: Context) {
 
     /**
      * 1. DataClient: Sincroniza estados constantes (variables que viven en la nube local).
-     * Manda el estado isWatchConnected = true/false al celular.
+     * Manda el estado isWatchConnected = true/false y el nivel de batería al celular.
      */
     fun syncWatchState(isConnected: Boolean) {
+        val battery = getBatteryLevel()
         val putDataReq = PutDataMapRequest.create("/watch_status").apply {
             dataMap.putBoolean("isWatchConnected", isConnected)
+            dataMap.putInt("batteryLevel", battery)
             dataMap.putLong("timestamp", System.currentTimeMillis()) // Forzamos actualización
         }.asPutDataRequest().setUrgent()
 
         dataClient.putDataItem(putDataReq).addOnSuccessListener {
-            Log.d("WatchComm", "Estado sincronizado con DataClient: isConnected=$isConnected")
+            Log.d("WatchComm", "Estado sincronizado con DataClient: isConnected=$isConnected, battery=$battery%")
         }.addOnFailureListener { e ->
             Log.e("WatchComm", "Error al sincronizar estado", e)
+        }
+    }
+
+    private fun getBatteryLevel(): Int {
+        val batteryIntent = context.registerReceiver(null, android.content.IntentFilter(android.content.Intent.ACTION_BATTERY_CHANGED))
+        val level = batteryIntent?.getIntExtra(android.os.BatteryManager.EXTRA_LEVEL, -1) ?: -1
+        val scale = batteryIntent?.getIntExtra(android.os.BatteryManager.EXTRA_SCALE, -1) ?: -1
+        return if (level >= 0 && scale > 0) {
+            ((level.toFloat() / scale.toFloat()) * 100f).toInt()
+        } else {
+            100
         }
     }
 
