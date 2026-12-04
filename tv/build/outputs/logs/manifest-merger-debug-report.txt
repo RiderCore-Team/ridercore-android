@@ -1,0 +1,691 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:2:1-34:12
+INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:2:1-34:12
+INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:2:1-34:12
+INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:2:1-34:12
+MERGED from [androidx.tv:tv-foundation:1.0.0-alpha10] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\02d4c9f080eebfef9d647209ded99382\transformed\tv-foundation-1.0.0-alpha10\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.tv:tv-material:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\f2b3cf5c3156a581aa2ad0458167a599\transformed\tv-material-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\19fe87c51fc65b127a2590c35e526732\transformed\material3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ed317aefa866d68407589600c27fa9e3\transformed\material\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94584c6ae630a9a8fcd8089ccec9850c\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ed5cc9cac8c726adb48e5bf77787d6d0\transformed\material-ripple\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\01a58ecd97fd52e295b9be3e2372c46b\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0f72d746251404b8483df5bd8db1a52c\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e5352b87b4baf61cd63f044d7dc7ce4b\transformed\foundation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e4ca570332196ce07b5d5862a61fe44d\transformed\ui-tooling-data\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c7192502b50fe81cf7164a68db844cbb\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\abb0ebef18346b0ceea8ed2c27609f7f\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\25cf3279789390b9a1ebde26ae5e50de\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\a9f5c1de71ceaf8d20d7962b9646e9b0\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\24bcea93a9ac010ad45179818507f3ed\transformed\ui-tooling-preview\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e11c856495c4c1a9d0a9ae645e32ef56\transformed\ui-graphics\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\38e13eeefa3f11ee027e26e82d2dcda0\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\731af93de56cbbd297139bc9f6a7eb13\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\7a57254dc987939fce061c2fbbb0f62a\transformed\runtime-retain\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\27e67199f08e73fd8656c4b6b23433e0\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bf21987d7c7b9b3a709871a0b5a28fe9\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6b9d398205faca6bcf4e426bfafe536b\transformed\integrity-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0191b9c7e8da878dfcf5b7e3220daa3d\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6a558fcc629b38f66af0d85716558146\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b95b6d0a7fe67eb4431d82f029f7f557\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c52339bd6dc9c63736078c179322b22f\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\af48de538103934a948520b79e5a959d\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:16:1-24:12
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5764bed7920a41b0333039faf29971a9\transformed\window-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.transition:transition:1.6.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e884c7c984da36b0e061181af2696f97\transformed\transition-1.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0571595bbb062c21d601bdeda8648ff8\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\baaf9e9353b40ea370e1bff6577db85f\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\9341801ed64021c43694f3e07a59464b\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\4d59641cddab89fc8b973721c0785ec3\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\3343ea966836aec6392f0e59a2d457aa\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0fcf75515e1805db2476b5086f2e01ee\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ca9d4de7701cc697eeeaccea231a0310\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\7355964fab1b05174ce087a725347d0a\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e192ce4d6333747c9376da8540a1f0e5\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3606d52e2312791f54ef88c70744d86\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\926d8a47c283783aaea39cd5e85f2b51\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b5d4b2b25530be5e2e043d17b535629c\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\65b24dbb8250f637ed7f681f9465f446\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\87fad8dea4fcc46c5d9cbec3ee61ab9f\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ce5a37ef38d77e1b9639341f2018510f\transformed\core-ktx-1.16.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\77d7add213c0d3ad9971f0c3a8b8a3a3\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\68f2b4d55c3e45d9c20f2fe5b5b67eb7\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\15ebcbe3b36b39ca851d1797bfa05d95\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\f3e5ef3d57a0b035eced50400e074740\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5d05a2668dcfb167c5321962b40f4159\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\20be54b13400c60c6536bdb7fb903259\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b5af932c8910504e58792e2a14b3ca8c\transformed\activity-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1c860a27fd6e47cc2c44d02be4b98230\transformed\savedstate-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\8b4fd3e532caabdf099d3b6d664c1753\transformed\savedstate-ktx-1.3.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dd5f7e3c486a75cd1ebec9879a78d7c6\transformed\savedstate-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\26e46c173a72939eaae1fd9ccef11049\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1b2559fe104fe2db0a59066423eb2c2a\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bff6b7a579949156c0eee60e6df33735\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\edf012196faae65c7b67fd3ea0c44b78\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e5911b5dd9a9153b3b7512da367b8233\transformed\ui\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\a34557e2c87efc6a3b686a847e8eae11\transformed\activity-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\af386056efe5aa186e59c5148eb01915\transformed\activity-compose-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5f788c533ec6a887e3edf5ac2bbd4cb1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ab5deb67aa4cd56e1ffb38bdc426e9a9\transformed\googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dcc16c1b097d053c7a80532691d1af4b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\9668efe49166c7402fae85324f3ce90c\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2ba5021aa2219c6ec4ba28b31234ec58\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\daab84f1c00b3a848de1fb1a1a119690\transformed\firebase-components-18.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e756da8056fae5ac1f7387350d731dd7\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3d396f96feeaf77f07764a3b7bbc1ab\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\57b01965a3d5d6a846fe4c73321844d1\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6700a139698bc9d96e02298a8397d741\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ff33c90f0af33d8ba03781453786426b\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c66a0159d47463c543b26a65e3470c66\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c549e2fbad248bdaa434b21f0d792fc7\transformed\grpc-android-1.57.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\675b4de3f4de0d0c48c73c8bf3123ed8\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:2:1-11:12
+	package
+		INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:4:5-67
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:5:5-79
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c549e2fbad248bdaa434b21f0d792fc7\transformed\grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c549e2fbad248bdaa434b21f0d792fc7\transformed\grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:5:22-76
+uses-feature#android.hardware.touchscreen
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:7:5-9:36
+	android:required
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:9:9-33
+	android:name
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:8:9-52
+uses-feature#android.software.leanback
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:10:5-12:35
+	android:required
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:12:9-32
+	android:name
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:11:9-49
+application
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:14:5-32:19
+INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:14:5-32:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6b9d398205faca6bcf4e426bfafe536b\transformed\integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6b9d398205faca6bcf4e426bfafe536b\transformed\integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0191b9c7e8da878dfcf5b7e3220daa3d\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0191b9c7e8da878dfcf5b7e3220daa3d\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6a558fcc629b38f66af0d85716558146\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6a558fcc629b38f66af0d85716558146\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c52339bd6dc9c63736078c179322b22f\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c52339bd6dc9c63736078c179322b22f\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5d05a2668dcfb167c5321962b40f4159\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5d05a2668dcfb167c5321962b40f4159\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dcc16c1b097d053c7a80532691d1af4b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dcc16c1b097d053c7a80532691d1af4b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3d396f96feeaf77f07764a3b7bbc1ab\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3d396f96feeaf77f07764a3b7bbc1ab\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:16:9-41
+	android:icon
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:18:9-58
+	android:allowBackup
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:15:9-35
+	android:banner
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:19:9-60
+	android:theme
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:20:9-71
+activity#com.syntaxislab.copiloto.tv.MainActivity
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:22:9-31:20
+	android:label
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:25:13-45
+	android:exported
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:24:13-36
+	android:theme
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:26:13-75
+	android:name
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:23:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LEANBACK_LAUNCHER
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:27:13-30:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:28:17-69
+	android:name
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:28:25-66
+category#android.intent.category.LEANBACK_LAUNCHER
+ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:29:17-86
+	android:name
+		ADDED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml:29:27-83
+uses-sdk
+INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+MERGED from [androidx.tv:tv-foundation:1.0.0-alpha10] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\02d4c9f080eebfef9d647209ded99382\transformed\tv-foundation-1.0.0-alpha10\AndroidManifest.xml:5:5-44
+MERGED from [androidx.tv:tv-foundation:1.0.0-alpha10] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\02d4c9f080eebfef9d647209ded99382\transformed\tv-foundation-1.0.0-alpha10\AndroidManifest.xml:5:5-44
+MERGED from [androidx.tv:tv-material:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\f2b3cf5c3156a581aa2ad0458167a599\transformed\tv-material-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.tv:tv-material:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\f2b3cf5c3156a581aa2ad0458167a599\transformed\tv-material-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\19fe87c51fc65b127a2590c35e526732\transformed\material3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\19fe87c51fc65b127a2590c35e526732\transformed\material3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ed317aefa866d68407589600c27fa9e3\transformed\material\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ed317aefa866d68407589600c27fa9e3\transformed\material\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94584c6ae630a9a8fcd8089ccec9850c\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94584c6ae630a9a8fcd8089ccec9850c\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ed5cc9cac8c726adb48e5bf77787d6d0\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ed5cc9cac8c726adb48e5bf77787d6d0\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\01a58ecd97fd52e295b9be3e2372c46b\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\01a58ecd97fd52e295b9be3e2372c46b\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0f72d746251404b8483df5bd8db1a52c\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0f72d746251404b8483df5bd8db1a52c\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e5352b87b4baf61cd63f044d7dc7ce4b\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e5352b87b4baf61cd63f044d7dc7ce4b\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e4ca570332196ce07b5d5862a61fe44d\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e4ca570332196ce07b5d5862a61fe44d\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c7192502b50fe81cf7164a68db844cbb\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c7192502b50fe81cf7164a68db844cbb\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\abb0ebef18346b0ceea8ed2c27609f7f\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\abb0ebef18346b0ceea8ed2c27609f7f\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\25cf3279789390b9a1ebde26ae5e50de\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\25cf3279789390b9a1ebde26ae5e50de\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\a9f5c1de71ceaf8d20d7962b9646e9b0\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\a9f5c1de71ceaf8d20d7962b9646e9b0\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\24bcea93a9ac010ad45179818507f3ed\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\24bcea93a9ac010ad45179818507f3ed\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e11c856495c4c1a9d0a9ae645e32ef56\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e11c856495c4c1a9d0a9ae645e32ef56\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\38e13eeefa3f11ee027e26e82d2dcda0\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\38e13eeefa3f11ee027e26e82d2dcda0\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\731af93de56cbbd297139bc9f6a7eb13\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\731af93de56cbbd297139bc9f6a7eb13\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\7a57254dc987939fce061c2fbbb0f62a\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\7a57254dc987939fce061c2fbbb0f62a\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:6:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\27e67199f08e73fd8656c4b6b23433e0\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\27e67199f08e73fd8656c4b6b23433e0\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bf21987d7c7b9b3a709871a0b5a28fe9\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bf21987d7c7b9b3a709871a0b5a28fe9\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6b9d398205faca6bcf4e426bfafe536b\transformed\integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6b9d398205faca6bcf4e426bfafe536b\transformed\integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0191b9c7e8da878dfcf5b7e3220daa3d\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0191b9c7e8da878dfcf5b7e3220daa3d\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6a558fcc629b38f66af0d85716558146\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6a558fcc629b38f66af0d85716558146\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b95b6d0a7fe67eb4431d82f029f7f557\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b95b6d0a7fe67eb4431d82f029f7f557\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c52339bd6dc9c63736078c179322b22f\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c52339bd6dc9c63736078c179322b22f\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\af48de538103934a948520b79e5a959d\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\af48de538103934a948520b79e5a959d\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5764bed7920a41b0333039faf29971a9\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5764bed7920a41b0333039faf29971a9\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.6.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e884c7c984da36b0e061181af2696f97\transformed\transition-1.6.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e884c7c984da36b0e061181af2696f97\transformed\transition-1.6.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0571595bbb062c21d601bdeda8648ff8\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0571595bbb062c21d601bdeda8648ff8\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\baaf9e9353b40ea370e1bff6577db85f\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\baaf9e9353b40ea370e1bff6577db85f\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\9341801ed64021c43694f3e07a59464b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\9341801ed64021c43694f3e07a59464b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\4d59641cddab89fc8b973721c0785ec3\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\4d59641cddab89fc8b973721c0785ec3\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\3343ea966836aec6392f0e59a2d457aa\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\3343ea966836aec6392f0e59a2d457aa\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0fcf75515e1805db2476b5086f2e01ee\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0fcf75515e1805db2476b5086f2e01ee\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ca9d4de7701cc697eeeaccea231a0310\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ca9d4de7701cc697eeeaccea231a0310\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\7355964fab1b05174ce087a725347d0a\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\7355964fab1b05174ce087a725347d0a\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e192ce4d6333747c9376da8540a1f0e5\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e192ce4d6333747c9376da8540a1f0e5\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3606d52e2312791f54ef88c70744d86\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3606d52e2312791f54ef88c70744d86\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\926d8a47c283783aaea39cd5e85f2b51\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\926d8a47c283783aaea39cd5e85f2b51\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b5d4b2b25530be5e2e043d17b535629c\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b5d4b2b25530be5e2e043d17b535629c\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\65b24dbb8250f637ed7f681f9465f446\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\65b24dbb8250f637ed7f681f9465f446\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\87fad8dea4fcc46c5d9cbec3ee61ab9f\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\87fad8dea4fcc46c5d9cbec3ee61ab9f\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ce5a37ef38d77e1b9639341f2018510f\transformed\core-ktx-1.16.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ce5a37ef38d77e1b9639341f2018510f\transformed\core-ktx-1.16.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\77d7add213c0d3ad9971f0c3a8b8a3a3\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\77d7add213c0d3ad9971f0c3a8b8a3a3\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\68f2b4d55c3e45d9c20f2fe5b5b67eb7\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\68f2b4d55c3e45d9c20f2fe5b5b67eb7\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\15ebcbe3b36b39ca851d1797bfa05d95\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\15ebcbe3b36b39ca851d1797bfa05d95\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\f3e5ef3d57a0b035eced50400e074740\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\f3e5ef3d57a0b035eced50400e074740\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5d05a2668dcfb167c5321962b40f4159\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5d05a2668dcfb167c5321962b40f4159\transformed\play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\20be54b13400c60c6536bdb7fb903259\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\20be54b13400c60c6536bdb7fb903259\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b5af932c8910504e58792e2a14b3ca8c\transformed\activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b5af932c8910504e58792e2a14b3ca8c\transformed\activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1c860a27fd6e47cc2c44d02be4b98230\transformed\savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1c860a27fd6e47cc2c44d02be4b98230\transformed\savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\8b4fd3e532caabdf099d3b6d664c1753\transformed\savedstate-ktx-1.3.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\8b4fd3e532caabdf099d3b6d664c1753\transformed\savedstate-ktx-1.3.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dd5f7e3c486a75cd1ebec9879a78d7c6\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dd5f7e3c486a75cd1ebec9879a78d7c6\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\26e46c173a72939eaae1fd9ccef11049\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\26e46c173a72939eaae1fd9ccef11049\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1b2559fe104fe2db0a59066423eb2c2a\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1b2559fe104fe2db0a59066423eb2c2a\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bff6b7a579949156c0eee60e6df33735\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bff6b7a579949156c0eee60e6df33735\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\edf012196faae65c7b67fd3ea0c44b78\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\edf012196faae65c7b67fd3ea0c44b78\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e5911b5dd9a9153b3b7512da367b8233\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e5911b5dd9a9153b3b7512da367b8233\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\a34557e2c87efc6a3b686a847e8eae11\transformed\activity-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\a34557e2c87efc6a3b686a847e8eae11\transformed\activity-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\af386056efe5aa186e59c5148eb01915\transformed\activity-compose-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\af386056efe5aa186e59c5148eb01915\transformed\activity-compose-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5f788c533ec6a887e3edf5ac2bbd4cb1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\5f788c533ec6a887e3edf5ac2bbd4cb1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ab5deb67aa4cd56e1ffb38bdc426e9a9\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ab5deb67aa4cd56e1ffb38bdc426e9a9\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dcc16c1b097d053c7a80532691d1af4b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\dcc16c1b097d053c7a80532691d1af4b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\9668efe49166c7402fae85324f3ce90c\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\9668efe49166c7402fae85324f3ce90c\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2ba5021aa2219c6ec4ba28b31234ec58\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2ba5021aa2219c6ec4ba28b31234ec58\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\daab84f1c00b3a848de1fb1a1a119690\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\daab84f1c00b3a848de1fb1a1a119690\transformed\firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e756da8056fae5ac1f7387350d731dd7\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\e756da8056fae5ac1f7387350d731dd7\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3d396f96feeaf77f07764a3b7bbc1ab\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3d396f96feeaf77f07764a3b7bbc1ab\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\57b01965a3d5d6a846fe4c73321844d1\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\57b01965a3d5d6a846fe4c73321844d1\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6700a139698bc9d96e02298a8397d741\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6700a139698bc9d96e02298a8397d741\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ff33c90f0af33d8ba03781453786426b\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\ff33c90f0af33d8ba03781453786426b\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c66a0159d47463c543b26a65e3470c66\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c66a0159d47463c543b26a65e3470c66\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c549e2fbad248bdaa434b21f0d792fc7\transformed\grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c549e2fbad248bdaa434b21f0d792fc7\transformed\grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\675b4de3f4de0d0c48c73c8bf3123ed8\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\675b4de3f4de0d0c48c73c8bf3123ed8\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\NiTo\AndroidStudioProjects\Copiloto\tv\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.10.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\83b0741b6fdac1119d66e274346d067a\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\81495910530b11a895626cf01f59b865\transformed\firebase-auth-23.0.0\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\12d32badf441d9090094a382648e6c7f\transformed\firebase-firestore-25.0.0\AndroidManifest.xml:21:17-111
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\0ed6d7af02c967d0fab826ffc34e23d0\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93d6bc13d30bf3ba01eeeba3c61addad\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\94726f75421b3047324205c49507d7e2\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\6704191f2c1f14dc1cb3aa3bdf878d0f\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\b90a12bd619852fc6ad855de1b01c4df\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\50e310af5d4ebd3a546f15e648d7f76d\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\1259eea4de1eb8e5b75d0596c95d4e79\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3d396f96feeaf77f07764a3b7bbc1ab\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\c3d396f96feeaf77f07764a3b7bbc1ab\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bfafc0c3c2f1339c80bc0f9e6607df33\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+permission#com.syntaxislab.copiloto.tv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+uses-permission#com.syntaxislab.copiloto.tv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\bc801e837323f421def1677db179e453\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\2f45a90409c1f76bd74ad5ef30f3a414\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\be64895ffa5dae4a111e540c92bb0b3a\transformed\play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\NiTo\.gradle\caches\9.5.0\transforms\93b5394e57259938c9b041b66a2bf607\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
